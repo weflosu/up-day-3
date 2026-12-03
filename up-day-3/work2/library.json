@@ -1,0 +1,26 @@
+[
+    {
+        "type": "book",
+        "id": 1,
+        "title": "Первая",
+        "year": 1960,
+        "isBorrowed": false,
+        "author": "Неизвестно"
+    },
+    {
+        "type": "magazine",
+        "id": 2,
+        "title": "Ностальгический",
+        "year": 2010,
+        "isBorrowed": false,
+        "number": 2323
+    },
+    {
+        "type": "dvd",
+        "id": 3,
+        "title": "Что",
+        "year": 2000,
+        "isBorrowed": true,
+        "duration": 2000
+    }
+]
